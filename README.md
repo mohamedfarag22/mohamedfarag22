@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1120,55:1E3A8A,100:0891B2&height=200&section=header&text=Mohamed%20Farag&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Machine%20Learning%20Engineer%20%C2%B7%20Generative%20AI%20%26%20Agentic%20Systems&descSize=17&descAlignY=66&animation=fadeIn" alt="Mohamed Farag — Machine Learning & Generative AI Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1120,55:1E3A8A,100:0891B2&height=200&section=header&text=Mohamed%20Farag&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Machine%20Learning%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20Systems&descSize=17&descAlignY=66&animation=fadeIn" alt="Mohamed Farag — Machine Learning & Generative AI Engineer" />
 </p>
 
 <div align="center">
