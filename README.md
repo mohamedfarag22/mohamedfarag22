@@ -1,14 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1120,55:1E3A8A,100:0891B2&height=200&section=header&text=Mohamed%20Farag&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agentic%20AI%20%7C%20NLP%20%7C%20RAG%20%7C%20MLOps&descSize=16&descAlignY=66&animation=fadeIn" alt="Mohamed Farag — AI & Machine Learning Engineer" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&repeat=true&lines=AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+Agentic+Systems+%7C+RAG;NLP+%7C+Deep+Learning+%7C+QLoRA+Fine-Tuning+%7C+MLOps" alt="AI Engineer Skills" />
+  <img src="assets/banner.svg" width="100%" alt="Mohamed Farag — AI & Machine Learning Engineer" />
 </p>
 
 <div align="center">
-
-Giza, Egypt
 
 [![GitHub](https://img.shields.io/badge/GitHub-mohamedfarag22-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mohamedfarag22)
 [![X](https://img.shields.io/badge/X-@Mohadfarag22-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Mohadfarag22)
