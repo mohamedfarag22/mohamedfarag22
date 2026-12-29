@@ -55,23 +55,6 @@ I am a **Machine Learning & Generative AI Engineer** focused on designing, fine-
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedfarag22&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedfarag22&theme=github" />
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedfarag22&theme=github_dark" alt="Mohamed Farag's GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedfarag22&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedfarag22&theme=github" />
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedfarag22&theme=github_dark" alt="Mohamed Farag's Top Languages" />
-  </picture>
-</div>
-
----
-
 <div align="center">
 <sub>Open to collaborations in Generative AI, Agentic Systems, and Production ML · Connect on <a href="https://github.com/mohamedfarag22">GitHub</a> or <a href="https://x.com/Mohadfarag22">X (@Mohadfarag22)</a></sub>
 </div>
