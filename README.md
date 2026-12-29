@@ -1,8 +1,8 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1120,55:1E3A8A,100:0891B2&height=200&section=header&text=Mohamed%20Farag&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Machine%20Learning%20Engineer%20%C2%B7%20Generative%20AI%20%26%20Agentic%20Systems&descSize=17&descAlignY=66&animation=fadeIn" alt="Mohamed Farag — Machine Learning & Generative AI Engineer" />
+</p>
+
 <div align="center">
-
-# Mohamed Farag
-
-**Machine Learning Engineer · Generative AI & Agentic Systems**
 
 Giza, Egypt
 
@@ -31,7 +31,7 @@ I am a **Machine Learning & Generative AI Engineer** focused on designing, fine-
 | **Generative AI & LLMs** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![RAG](https://img.shields.io/badge/RAG-4A5568?style=flat-square) ![QLoRA](https://img.shields.io/badge/QLoRA%20%2F%20LoRA-4A5568?style=flat-square) |
 | **ML, NLP & Vision** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
 | **MLOps & Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Kubeflow](https://img.shields.io/badge/Kubeflow-4279F4?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| **Data & Vector Stores** | ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
+| **Data & Vector Stores** | ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) |
 
 ---
 
@@ -54,10 +54,16 @@ I am a **Machine Learning & Generative AI Engineer** focused on designing, fine-
 ## GitHub Activity
 
 <div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=mohamedfarag22&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="Mohamed Farag's GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedfarag22&layout=compact&hide_border=true&theme=transparent&title_color=58a6ff&text_color=8b949e&langs_count=6" alt="Mohamed Farag's Top Languages" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedfarag22&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedfarag22&theme=github" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamedfarag22&theme=github_dark" alt="Mohamed Farag's GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedfarag22&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedfarag22&theme=github" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamedfarag22&theme=github_dark" alt="Mohamed Farag's Top Languages" />
+  </picture>
 </div>
 
 ---
