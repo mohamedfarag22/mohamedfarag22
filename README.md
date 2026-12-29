@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1120,55:1E3A8A,100:0891B2&height=200&section=header&text=Mohamed%20Farag&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Machine%20Learning%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20Systems&descSize=17&descAlignY=66&animation=fadeIn" alt="Mohamed Farag — Machine Learning & Generative AI Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1120,55:1E3A8A,100:0891B2&height=200&section=header&text=Mohamed%20Farag&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agentic%20AI%20%7C%20NLP%20%7C%20RAG%20%7C%20MLOps&descSize=16&descAlignY=66&animation=fadeIn" alt="Mohamed Farag — AI & Machine Learning Engineer" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&repeat=true&lines=AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+Agentic+Systems+%7C+RAG;NLP+%7C+Deep+Learning+%7C+QLoRA+Fine-Tuning+%7C+MLOps" alt="AI Engineer Skills" />
 </p>
 
 <div align="center">
